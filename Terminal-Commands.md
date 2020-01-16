@@ -8,23 +8,23 @@ Terminal commands are AMD modules that are referenced in a terminal commands ind
 
 A terminal module has:
 
-- [ ] command
+- [ ] **command**
     - [ ] Type: String
     - [ ] The unique name of the handler
     - [ ] Used as a reference for logic that determines next command (see more on “next” command relationship)
-- [ ] description
+- [ ] **description**
     - [ ] Type: Array<String>
     - [ ] Elements are a text description of the command
     - [ ] This is used in by the help command
         - [ ] https://github.com/tophstar/lib-ng-terminal/blob/CWC/standard-terminal-commands/source/terminal/src/terminal_commands/help.js#L21
-- [ ] parentCommand
+- [ ] **parentCommand**
     - [ ] Type: Array<String>
     - [ ] Elements are string values indicate which “parent” commands can invoke this command
         - [ ] Must be a match to another terminal_command’s command property
         - [ ] Generally includes a reference to itself so that it can invoke itself to handle errors
             - [ ] CommandBroker will filter out “parent” commands that can invoke this command. (see more on “next” command relationship)
                 - [ ] https://github.com/tophstar/lib-ng-terminal/blob/CWC/standard-terminal-commands/source/terminal/src/providers/command-broker.js#L130
-- [ ] handle
+- [ ] **handle**
     - [ ] Type: Function
     - [ ] Description: This is the function that is invoked when the command is executed by the client (see command broker)
     - [ ] Args:
@@ -49,7 +49,7 @@ A terminal module has:
                 - [ ] https://github.com/tophstar/lib-ng-terminal/blob/CWC/standard-terminal-commands/source/terminal/src/terminal_commands/clear.js#L14
         - [ ] A promise
             - [ ] The broker will wait until the promise has been resolved to complete the command (see CommandBroker)
-- [ ] outText(s)
+- [ ] **outText**(s)
     - [ ] Type: Array<String>
     - [ ] This is not currently a module / object property
     - [ ] Each possible logic branch will have an associated outText
