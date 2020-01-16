@@ -7,6 +7,7 @@
     * [Dependencies](https://github.com/tophstar/lib-ng-terminal/wiki/Dependencies)
     * [Optimizations](https://github.com/tophstar/lib-ng-terminal/wiki/Optimizations)
     * [Browser Support](https://github.com/tophstar/lib-ng-terminal/wiki/Javascript-Version-&&-Browser-Support)
+    * [Lint](https://github.com/tophstar/lib-ng-terminal/wiki/Lint)
 * Understanding the Application
   * [UX and Design](https://github.com/tophstar/lib-ng-terminal/wiki/UX-&&-Design)
   * [CommandBroker](https://github.com/tophstar/lib-ng-terminal/wiki/CommandBroker)
