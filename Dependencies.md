@@ -1,0 +1,66 @@
+# Bower Components
+- [ ] Angular
+    - [ ] Front-end "MVC" framework library
+- [ ] Angular-bootstrap
+    - [ ] Integration for bootstrap with Angular
+- [ ] Angular-sanitize
+    - [ ] Strip out dangerous html
+    - [ ] @todo identify usage in codebase
+- [ ] Bootstrap
+    - [ ] Used for simple responsive design elements
+- [ ] Dialogs
+    - [ ] Used to generating application modals and dialogs 
+    - [ ] @todo identify usage in this codebase
+- [ ] jquery
+    - [ ] AngularJS dependency
+    - [ ] Used to launch the application in the harness
+        - [ ] https://github.com/tophstar/lib-ng-terminal/blob/master/utility/terminal-harness.js
+- [ ] Less
+    - [ ] Builds the css from less entry point index file terminal.less
+- [ ] requre.js
+    - [ ] Require gathers the AMD modules
+        - [ ] What are AMD modules: https://www.davidbcalhoun.com/2014/what-is-amd-commonjs-and-umd/
+        - [x] https://www.sitepoint.com/building-library-with-requirejs/
+    - [ ] Outputs the bundled (monolithic) js file into the build dir
+    - [ ] Bundles in in library dependencies
+        - [ ] angular
+        - [ ] bootstrap
+        - [ ] dialogs
+
+# NPM / package.json
+- [ ] ”grunt": "~0.4.4",
+    - [ ] Command line builder
+- [ ]  "grunt-contrib-clean": "~0.5.0",
+    - [ ] Not used?
+- [ ]  "grunt-contrib-copy": "~0.5.0",
+    - [ ] Used to move built files
+- [ ]  "grunt-contrib-cssmin": "~0.9.0",
+    - [ ] Maybe a dependency of less
+- [ ]  "grunt-contrib-jshint": "~2.1.0",
+    - [ ] Required for grunt to run jshint
+- [ ]  "grunt-contrib-less": "~0.10.0",
+    - [ ] Required for grunt to run less
+- [ ]  "grunt-contrib-requirejs": "~0.4.3",
+    - [ ] Require for grunt to run requirejs
+- [ ]  "grunt-contrib-uglify": "~0.4.0",
+    - [ ] Required for grunt to run uglify
+    - [ ] See Build Process for more on uglify
+- [ ]  "grunt-contrib-watch": "~0.6.0",
+    - [ ] Used to dynamically build project while developing
+    - [ ] Not used
+- [ ]  "jshint": "^2.11.0",
+    - [ ] Project Linting
+- [ ]  "requirejs": "~2.1.11"
+    - [ ] See BowerComponents
+    - [ ] @todo why is this installed via NPM and Bower?
+
+# Notes
+- [x] Why was node_modules included in the repo?
+    - [x] For the zend server?
+    - [x] For the GitHub io?
+    - [x] I don’t know?
+- [x] Why was bower used?
+    - [x] Why was bower_components included in the repo?
+    - [x] For the zend server?
+    - [x] For the GitHub io?
+    - [x] Can’t remember….
