@@ -14,7 +14,7 @@ Hello and thanks for visiting.  You may be asking what purpose does this applica
 
 To help understand the structure of this application it is best to start with these reference materials that answer the following questions:
 
-**How is it Build?**
+**How is it Build?** https://github.com/tophstar/lib-ng-terminal/wiki/Build-Process
 
 **What are TerminalCommands?** https://github.com/tophstar/lib-ng-terminal/wiki/Terminal-Commands
 
