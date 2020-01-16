@@ -1,5 +1,5 @@
 # Definition
-Terminal commands are AMD modules that are referenced in a terminal commands index.  These are the commands that the client displays as availible commands for the terminal interface.
+Terminal commands are the most dynamic aspect of the application, represented as the commands that the client displays in the terminal interface.  In code the code base these are AMD modules that are loaded into the application via a terminal commands index.  
 
 - [ ] AMD Modules: https://github.com/tophstar/lib-ng-terminal/tree/master/source/terminal/src/terminal_commands/
 - [ ] Index: https://github.com/tophstar/lib-ng-terminal/blob/master/source/terminal/src/terminal_commands.js
