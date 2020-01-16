@@ -13,4 +13,5 @@
   * [CommandBroker](https://github.com/tophstar/lib-ng-terminal/wiki/CommandBroker)
   * [TerminalCommands](https://github.com/tophstar/lib-ng-terminal/wiki/Terminal-Commands)
   * [TerminalOutput](https://github.com/tophstar/lib-ng-terminal/wiki/TerminalOutput)
+  * [State Management](https://github.com/tophstar/lib-ng-terminal/wiki/State-and-Event-Management)
 
