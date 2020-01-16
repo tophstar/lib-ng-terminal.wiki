@@ -17,8 +17,8 @@ The CommandBroker is a provider that holds the possible TerminalCommands in stat
         - [ ] session: tempSession
             - [ ] Used so the session is not overridden when passed into the handler
             - [ ] Application $scope.session is updated via after the handle function finishes executing or the promise resolves
-                - [ ] After function executes: https://github.com/tophstar/lib-ng-terminal/blob/CWC/standard-terminal-commands/source/terminal/src/providers/command-broker.js#L169
-                - [ ] After Promise Resolved: https://github.com/tophstar/lib-ng-terminal/blob/CWC/standard-terminal-commands/source/terminal/src/providers/command-broker.js#L157
+                - [ ] After function executes: https://github.com/tophstar/lib-ng-terminal/blob/master/source/terminal/src/providers/command-broker.js#L78
+                - [ ] After Promise Resolved: https://github.com/tophstar/lib-ng-terminal/blob/master/source/terminal/src/providers/command-broker.js#L78
         - [ ] cmd: consoleInput
             - [ ] Type: String
             - [ ] Description: The command input by the client
@@ -34,4 +34,4 @@ The CommandBroker is a provider that holds the possible TerminalCommands in stat
     - [ ] Wait on the promise to resolve then
         - [ ] Add a child handler if relevant
         - [ ] scope.safeApply to kick of the angular lifecycle so changes can be displayed
-            - [ ] https://github.com/tophstar/lib-ng-terminal/blob/CWC/standard-terminal-commands/source/terminal/src/providers/command-broker.js#L145
+            - [ ] https://github.com/tophstar/lib-ng-terminal/blob/master/source/terminal/src/providers/command-broker.js#L80
