@@ -1,5 +1,3 @@
-# Welcome to the lib-ng-terminal wiki!
-
 Hello and thanks for visiting.  You may be asking what purpose does this application serve?  Here are the reasons I created this application.
 - [ ] I wanted to create something unique for an RSVP process for my wedding.
 - [ ] I thought it would be fun to have a dynamic terminal application that could be used in other projects.  I.e. my personal website uses it.
