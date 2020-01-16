@@ -27,7 +27,7 @@ A terminal module has:
 - [ ] **handle**
     - [ ] Type: Function
     - [ ] Description: This is the function that is invoked when the command is executed by the client (see command broker)
-    - [ ] Args:
+    - [ ] @params:
         - [ ] session
             - [ ] Type: Object
             - [ ] This is where $scope.session is passed into the handler
@@ -42,7 +42,7 @@ A terminal module has:
             - [ ] This is where $scope is passed in
             - [ ] Used to broadcast events like terminal wait when it’s an async command
               - [ ] https://github.com/tophstar/lib-ng-terminal/blob/CWC/standard-terminal-commands/source/terminal/src/terminal_commands/blog/blog-redirect.js#L22
-    - [ ] Returns
+    - [ ] **@returns**
         - [ ] Nothing
             - [ ] In this case something must be pushed to the session.output array.
             - [ ] Or it is possible to call safeApply manually as with the clear command
