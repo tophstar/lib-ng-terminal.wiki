@@ -8,3 +8,4 @@ Documentation of build related optimization have / have not been implemented.
 - [ ] No commons.js
 - [ ] No chunking
 - [ ] No Lazy Loading with a monolithic js file as the final product
+- [ ] No minified CSS
