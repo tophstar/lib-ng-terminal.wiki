@@ -1,4 +1,4 @@
-## Terminal Commands
+## Compile via Terminal Commands
 
 ````
 git clone https://github.com/tophstar/lib-ng-terminal.git
