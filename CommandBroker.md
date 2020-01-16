@@ -1,5 +1,5 @@
 ## Definition:
-The CommandBroker is a provider that holds the possible TerminalCommands in state and executes the invocation TerminalCommand handler functions when requested by the client.
+The CommandBroker is a provider that holds the possible TerminalCommands in state and has the logic needed to execute the invocation TerminalCommand handler functions when requested by the client.
 
 - [ ] Module: https://github.com/tophstar/lib-ng-terminal/blob/master/source/terminal/src/providers/command-broker.js
 
