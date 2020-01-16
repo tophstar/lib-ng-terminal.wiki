@@ -10,8 +10,8 @@
     * [Lint](https://github.com/tophstar/lib-ng-terminal/wiki/Lint)
 * Understanding the Application
   * [UX and Design](https://github.com/tophstar/lib-ng-terminal/wiki/UX-&&-Design)
+  * [State Management](https://github.com/tophstar/lib-ng-terminal/wiki/State-and-Event-Management)
+* Core Components
   * [CommandBroker](https://github.com/tophstar/lib-ng-terminal/wiki/CommandBroker)
   * [TerminalCommands](https://github.com/tophstar/lib-ng-terminal/wiki/Terminal-Commands)
   * [TerminalOutput](https://github.com/tophstar/lib-ng-terminal/wiki/TerminalOutput)
-  * [State Management](https://github.com/tophstar/lib-ng-terminal/wiki/State-and-Event-Management)
-
