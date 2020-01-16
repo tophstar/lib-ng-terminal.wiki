@@ -12,4 +12,5 @@
   * [UX and Design](https://github.com/tophstar/lib-ng-terminal/wiki/UX-&&-Design)
   * [CommandBroker](https://github.com/tophstar/lib-ng-terminal/wiki/CommandBroker)
   * [TerminalCommands](https://github.com/tophstar/lib-ng-terminal/wiki/Terminal-Commands)
+  * [TerminalOutput](https://github.com/tophstar/lib-ng-terminal/wiki/TerminalOutput)
 
