@@ -9,3 +9,4 @@
     * [Grunt Task: Default](https://github.com/tophstar/lib-ng-terminal/wiki/Build-Process#grunt-task-default)
     * [Dependencies](https://github.com/tophstar/lib-ng-terminal/wiki/Dependencies)
     * [Optimizations](https://github.com/tophstar/lib-ng-terminal/wiki/Optimizations)
+    * [Browser Support](https://github.com/tophstar/lib-ng-terminal/wiki/Javascript-Version-&&-Browser-Support)
