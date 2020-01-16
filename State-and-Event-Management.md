@@ -15,4 +15,5 @@ This page is an index of the major state drivers in this application.  The strat
 - [ ] Events & Watchers
 - [ ] Output
 
-# Options and Terminal Config?
+# Options and Terminal Config
+- [ ] Options are passed in via the terminal-harness, this state is help in the Options module and is generally immutable
