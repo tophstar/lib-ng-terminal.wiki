@@ -5,6 +5,6 @@
 * Understanding the Code
   * [CommandBroker](https://github.com/tophstar/lib-ng-terminal/wiki/CommandBroker)
   * [TerminalCommands](https://github.com/tophstar/lib-ng-terminal/wiki/Terminal-Commands)
-* Understanding the Build Process
+* Build Process
     * [Grunt Task: Default](https://github.com/tophstar/lib-ng-terminal/wiki/Build-Process#grunt-task-default)
     * [Dependencies](https://github.com/tophstar/lib-ng-terminal/wiki/Dependencies)
