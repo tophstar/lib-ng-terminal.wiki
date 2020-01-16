@@ -1,11 +1,10 @@
-# Definition:
+# Definition
 Terminal commands are AMD modules that are referenced in a terminal commands index.  These are the commands that the client displays as availible commands for the terminal interface.
 
 - [ ] AMD Modules: https://github.com/tophstar/lib-ng-terminal/tree/master/source/terminal/src/terminal_commands/
 - [ ] Index: https://github.com/tophstar/lib-ng-terminal/blob/master/source/terminal/src/terminal_commands.js
 
-# Structure:
-
+# Structure
 A terminal module has:
 
 - [ ] **command**
@@ -53,3 +52,6 @@ A terminal module has:
     - [ ] Type: Array<String>
     - [ ] This is not currently a module / object property
     - [ ] Each possible logic branch will have an associated outText
+
+# State
+General TerminalCommands are stateless.
