@@ -9,7 +9,7 @@ The CommandBroker is a provider that holds the possible TerminalCommands in stat
 - [ ] The provider's main job is to invoke the TerminalCommand handle functions via javascript's apply() (to pass in the arguments and context)
     - [ ] Handler Invocation:
         - [ ] Code:
-            - [ ] https://github.com/tophstar/lib-ng-terminal/blob/CWC/standard-terminal-commands/source/terminal/src/providers/command-broker.js#L141
+            - [ ] https://github.com/tophstar/lib-ng-terminal/blob/master/source/terminal/src/providers/command-broker.js#L63
     - [ ] Context:
         - [ ] Type: Object
         - [ ] Description: The passed in context is the TerminalCommand AMD object
