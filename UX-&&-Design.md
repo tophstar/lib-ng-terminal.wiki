@@ -1,5 +1,5 @@
 # Definition:
-Here are a description and explain UX and Design intentions.
+This page is an inventory of UX and Design elements that were considered for this application.
 
 # Responsive 
 - [ ] Currently the screen will simply shrink and fit everything in less space.
