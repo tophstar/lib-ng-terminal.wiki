@@ -15,5 +15,7 @@ Hello and thanks for visiting.  You may be asking what purpose does this applica
 To help understand the structure of this application it is best to start with these reference materials that answer the following questions:
 
 **How is it Build?**
+
 **What are TerminalCommands?** https://github.com/tophstar/lib-ng-terminal/wiki/Terminal-Commands
+
 **What is the CommandBroker?** https://github.com/tophstar/lib-ng-terminal/wiki/CommandBroker
