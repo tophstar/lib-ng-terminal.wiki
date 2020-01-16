@@ -35,3 +35,7 @@ The CommandBroker is a provider that holds the possible TerminalCommands in stat
         - [ ] Add a child handler if relevant
         - [ ] scope.safeApply to kick of the angular lifecycle so changes can be displayed
             - [ ] https://github.com/tophstar/lib-ng-terminal/blob/master/source/terminal/src/providers/command-broker.js#L80
+
+
+## State
+This module contains the handlers and child handlers that are "loaded" when the angular application is bootstrapped.
