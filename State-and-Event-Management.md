@@ -12,8 +12,7 @@ This page is an index of the major state drivers in this application.  The strat
 - [ ] See: https://github.com/tophstar/lib-ng-terminal/wiki/TerminalOutput#state
 
 ## $scope
-- [ ] Events & Watchers
-- [ ] Output
+- [ ] Top level $scope is used to broadcast events and bind watchers
 
 ## Options and Terminal Config
 - [ ] Options are passed in via the terminal-harness, this state is help in the Options module and is generally immutable
