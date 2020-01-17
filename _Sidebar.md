@@ -2,6 +2,7 @@
   * [Welcome](https://github.com/tophstar/lib-ng-terminal/wiki#welcome-to-the-lib-ng-terminal-wiki)
 * Getting Started
   * [Build and Run](https://github.com/tophstar/lib-ng-terminal/wiki/Build-Process#compile-via-terminal-commands)
+  * [Dev Harness](https://github.com/tophstar/lib-ng-terminal/wiki/Dev-Harness)
 * Build Process
     * [Grunt Task: Default](https://github.com/tophstar/lib-ng-terminal/wiki/Build-Process#grunt-task-default)
     * [Dependencies](https://github.com/tophstar/lib-ng-terminal/wiki/Dependencies)
